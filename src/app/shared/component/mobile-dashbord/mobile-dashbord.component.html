@@ -1,0 +1,16 @@
+
+
+<div class="container">
+    <div class="row" *ngIf="mobileArr.length > 0; else noMobile">
+        <div class="col-12" *ngFor="let mobile of mobileArr">
+            <app-mobile-card [mobileObj]="mobile"></app-mobile-card>
+        </div>
+    </div>
+</div>
+
+
+<ng-template #noMobile>
+  <p class="aleart alert-info">
+    No mobile Data !!!
+  </p>
+</ng-template>
